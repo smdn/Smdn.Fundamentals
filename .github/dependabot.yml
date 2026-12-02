@@ -75,3 +75,9 @@ updates:
         update-types:
           - "version-update:semver-minor"
           - "version-update:semver-patch"
+
+      # The following packages should be updated manually, so ignore them.
+      - dependency-name: "System.Buffers"
+      - dependency-name: "System.Memory"
+      - dependency-name: "System.Text.Encoding.CodePages"
+        # No update-types; i.e., ignore any updates
